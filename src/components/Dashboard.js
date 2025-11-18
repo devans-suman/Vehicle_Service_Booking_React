@@ -143,7 +143,7 @@ const handleDelete = async (id) => {
             <th>Make</th>
             <th>Model</th>
             <th>Registration</th>
-            <th>Actions</th> {/* ✅ Added Actions column */}
+            <th>Actions</th> 
           </tr>
         </thead>
         <tbody>
@@ -155,14 +155,14 @@ const handleDelete = async (id) => {
                 <span className="badge bg-primary">{v.registrationNumber}</span>
               </td>
               <td>
-                {/* ✅ Edit Button */}
+                {/* Edit Button */}
                 <button
                   className="btn btn-primary btn-sm me-2"
                   onClick={() => navigate(`/edit-vehicle/${v.vehicleId}`)}
                 >
                   Edit
                 </button>
-                {/* ✅ Delete Button */}
+                {/* Delete Button */}
                 <button
                   className="btn btn-danger btn-sm"
                   onClick={() => handleDelete(v.vehicleId)}
@@ -226,7 +226,7 @@ const handleDelete = async (id) => {
           <p className="text-muted">No bookings found.</p>
         )}
 
-        {/* In-Dashboard Booking Edit (Reschedule) Form */}
+        {/* In-Dashboard Booking Edit  Form */}
         {editingBooking && (
           <form onSubmit={handleBookingUpdate} className="edit-form mt-4 p-4 border rounded shadow-sm bg-light">
             <h5 className="mb-3">🔄 Reschedule Booking</h5>

@@ -22,10 +22,7 @@
   background: url('../assets/CarLogo.jpg') no-repeat center center;
   background-size: cover;
 
-  /* 🔁 Optional fallback (if image is missing or you prefer solid):
-     Uncomment this line below and comment out the image line above.
-  */
-  /* background: linear-gradient(180deg, #0f172a, #111827); */
+  
 }
 
 .hero-overlay {

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import vehicleApi from '../services/vehicleApi';
 import { updateVehicle } from '../services/vehicleService';
-//import '../styling/EditVehicle.css'; // Optional: for custom styling
+
 
 function EditVehicle() {
   const { id } = useParams();

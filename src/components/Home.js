@@ -80,7 +80,7 @@ function Home() {
 </section>
 
  
-      {/* --- ✅ NEW: Contact Us Section --- */}
+      {/* --- NEW: Contact Us Section --- */}
       <section id="contact" className="contact-us">
   <h3 className="contact-title">📞 Get In Touch</h3>
   <div className="contact-container">
